@@ -53,15 +53,28 @@ Alrededor de $34,999MXN
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 
+Número óptimo de threads: 890
+
+Tiempo: 1.43seg
+
 <img width="594" alt="alcurv" src="https://user-images.githubusercontent.com/48254222/142962235-ead9cabf-4f61-4995-a495-f7b476f8cd08.png">
+
 ### Escala de grises
 
+Número óptimo de threads: 1
+
+Tiempo: 2.76seg
 
 <img width="594" alt="alesc" src="https://user-images.githubusercontent.com/48254222/142962234-3df1540d-b79b-414d-8eb8-8bbe27c9e01f.png">
+
 ### Efecto blurring
 
+Número óptimo de threads: 70
+
+Tiempo: 17.49seg
 
 <img width="598" alt="alblur" src="https://user-images.githubusercontent.com/48254222/142962232-665e136d-cda7-4663-b819-a7726f7e4b53.png">
+
 # Huawei Matebook
 ##  Especificaciones del equipo.
 ##  Precio.
