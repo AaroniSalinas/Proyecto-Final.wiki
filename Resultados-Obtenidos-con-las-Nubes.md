@@ -94,7 +94,14 @@ Tiempo: 9.756seg
 ![image](https://user-images.githubusercontent.com/48254222/142965117-b261d4a8-0a7d-41fa-9f51-ca16668aae80.png)
 
 ##  Especificaciones de máquina en nube.
+```
+OS: Ubuntu 18.04 x64
+Ram: 2048 MB
+Memoria: 55GB SSD
+CPU: 1 CPU virtual
+```
 ##  Precio.
+$10 dólares al mes
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 
