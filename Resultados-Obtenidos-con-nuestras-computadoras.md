@@ -77,6 +77,8 @@ Tiempo: 17.49seg
 
 # Huawei Matebook
 ##  Especificaciones del equipo.
+![image](https://user-images.githubusercontent.com/48254222/142964746-bb2c7695-e1a2-4be1-9f7c-b51cefc9181c.png)
+
 ##  Precio.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
