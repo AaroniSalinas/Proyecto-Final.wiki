@@ -27,6 +27,10 @@ Tiempo: 0.459seg
 
 ### Efecto blurring
 
+Número de threads óptimo: 1
+
+Tiempo: 12.056seg
+
 ![image](https://user-images.githubusercontent.com/38736789/142959201-10ecbc01-ff17-41e1-adea-693c985cbc99.png)
 
 # Digital Ocean
