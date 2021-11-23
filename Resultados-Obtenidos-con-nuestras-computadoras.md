@@ -79,11 +79,6 @@ Tiempo: 17.49seg
 ![image](https://user-images.githubusercontent.com/48254222/142969392-1d71bfef-db0b-4409-ad40-229f5364da57.png)
 
 ```
-Procesador: Intel Core i5-8265U, 1.60GHz
-Ram: 12GB
-CPU cores: 4
-Threads/core: 8
-``````
 Procesador: Intel i5-1135G7, 1.60GHz
 Ram: 8GB
 CPU cores: 2
