@@ -98,13 +98,24 @@ Tiempo: 9.756seg
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 
+Número de threads óptimo: 1
+
+Tiempo: 1.408seg
+
 <img width="597" alt="curvvult" src="https://user-images.githubusercontent.com/48254222/142965496-57493e73-28f8-4681-8f22-aea4a9fe644a.png">
 
 ### Escala de grises
+
+Número de threads óptimo: 1
+
+Tiempo: 0.176seg
 
 <img width="598" alt="escvult" src="https://user-images.githubusercontent.com/48254222/142965500-55e8970d-bbfe-4b39-8e80-b5ebb24b285b.png">
 
 ### Efecto blurring
 
+Número de threads óptimo: 1
+
+Tiempo: 4.401seg
 
 <img width="595" alt="blurvult" src="https://user-images.githubusercontent.com/48254222/142965498-05a5d7db-9b94-46fe-b15e-83c6593641b6.png">
