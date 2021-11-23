@@ -60,7 +60,9 @@ Tiempo: 0.306seg
 
 ### Efecto blurring
 <img width="597" alt="blur" src="https://user-images.githubusercontent.com/48254222/142959455-f9f26fe1-47a0-4b24-9a6e-190cd2f0d79d.png">
-Se encontró que el número de threads óptimo es de tal.
+Número de threads óptimo: 1
+
+Tiempo: 9.756seg
 
 # Vultr
 ##  Especificaciones de máquina en nube.
