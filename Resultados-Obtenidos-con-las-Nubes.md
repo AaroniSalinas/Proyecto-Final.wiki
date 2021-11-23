@@ -45,11 +45,17 @@ Tiempo: 12.056seg
 # Digital Ocean
 ![image](https://user-images.githubusercontent.com/48254222/142958308-f58dec5f-f53a-4071-94e8-48d5b8ed577e.png)
 ##  Especificaciones de máquina en nube.
-Basic - Premium AMD 
-1GB RAM
-25GB SSD
+
+```
+OS: Ubuntu 20.04 (LTS) x64
+Procesador: Basic - Premium AMD 
+Ram: 1GB
+Memoria: 25GB SSD
+CPU: 1 CPU virtual
+```
 
 ## Precio.
+$0 prueba gratuita por 15 días.
 $6 dólares al mes
 
 ##  Gráficas de resultados y #threads óptimo.
