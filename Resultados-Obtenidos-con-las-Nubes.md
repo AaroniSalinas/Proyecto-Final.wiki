@@ -12,6 +12,7 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 ### Efecto blurring
 
 # Digital Ocean
+![image](https://user-images.githubusercontent.com/48254222/142958308-f58dec5f-f53a-4071-94e8-48d5b8ed577e.png)
 ##  Especificaciones de máquina en nube.
 Basic - Premium AMD 
 1GB RAM
