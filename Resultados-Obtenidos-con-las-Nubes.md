@@ -43,7 +43,9 @@ Tiempo: 12.056seg
 ![image](https://user-images.githubusercontent.com/38736789/142959201-10ecbc01-ff17-41e1-adea-693c985cbc99.png)
 
 # Digital Ocean
+
 ![image](https://user-images.githubusercontent.com/48254222/142958308-f58dec5f-f53a-4071-94e8-48d5b8ed577e.png)
+
 ##  Especificaciones de máquina en nube.
 
 ```
@@ -65,8 +67,7 @@ Número de threads óptimo: 290
 
 Tiempo: 0.540seg
 
-<img width="596" alt="curv" src="https://user-images.githubusercontent.com/48254222/142959461-fdd81427-0a78-44e7-83d7-af2fd3b10a68.png">
-
+<img width="595" alt="int" src="https://user-images.githubusercontent.com/48254222/142963464-bfd82a58-c839-4311-b7df-f8c2df29067f.png">
 
 
 ### Escala de grises
@@ -75,8 +76,7 @@ Número de threads óptimo: 1
 
 Tiempo: 0.306seg
 
-<img width="595" alt="esc" src="https://user-images.githubusercontent.com/48254222/142959460-df179e63-2b84-455e-999c-c93495a4c630.png">
-
+<img width="595" alt="esc" src="https://user-images.githubusercontent.com/48254222/142963461-0db3adfd-4289-430f-af1f-3caab23ffc41.png">
 
 
 ### Efecto blurring
@@ -85,8 +85,7 @@ Número de threads óptimo: 1
 
 Tiempo: 9.756seg
 
-<img width="597" alt="blur" src="https://user-images.githubusercontent.com/48254222/142959455-f9f26fe1-47a0-4b24-9a6e-190cd2f0d79d.png">
-
+<img width="596" alt="blur" src="https://user-images.githubusercontent.com/48254222/142963460-787a20b9-3997-43fe-89f5-441846394aef.png">
 
 # Vultr
 ##  Especificaciones de máquina en nube.
