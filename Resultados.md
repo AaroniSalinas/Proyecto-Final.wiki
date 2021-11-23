@@ -7,6 +7,6 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 # Google Cloud
 ##  Especificaciones de máquina en nube.
 ##  Gráficas de resultados y #threads óptimo.
-**Integración**
-**Escala de grises**
-**Efecto blurring**
+### Integración
+### Escala de grises
+### Efecto blurring
