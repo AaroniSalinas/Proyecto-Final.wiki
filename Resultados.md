@@ -11,14 +11,14 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 ### Escala de grises
 ### Efecto blurring
 
-# Google Cloud
+# Digital Ocean
 ##  Especificaciones de máquina en nube.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 ### Escala de grises
 ### Efecto blurring
 
-# Google Cloud
+# Vultr
 ##  Especificaciones de máquina en nube.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
