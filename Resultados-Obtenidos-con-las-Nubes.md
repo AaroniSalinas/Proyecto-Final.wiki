@@ -88,6 +88,9 @@ Tiempo: 9.756seg
 <img width="596" alt="blur" src="https://user-images.githubusercontent.com/48254222/142963460-787a20b9-3997-43fe-89f5-441846394aef.png">
 
 # Vultr
+
+![image](https://user-images.githubusercontent.com/48254222/142965117-b261d4a8-0a7d-41fa-9f51-ca16668aae80.png)
+
 ##  Especificaciones de máquina en nube.
 ##  Precio.
 ##  Gráficas de resultados y #threads óptimo.
