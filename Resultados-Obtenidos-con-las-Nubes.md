@@ -10,11 +10,18 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 ##  Precio.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
+
 Número de threads óptimo: 100
+
 Tiempo: 0.817seg
+
 ![image](https://user-images.githubusercontent.com/38736789/142959185-ea18a61c-dd40-41aa-a20d-9199646d9061.png)
 
 ### Escala de grises
+
+Número de threads óptimo: 1
+
+Tiempo: 0.459seg
 
 ![image](https://user-images.githubusercontent.com/38736789/142959192-a5b642f0-7691-41d0-98b5-cff42ebcb771.png)
 
