@@ -12,7 +12,7 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 ### Efecto blurring
 
 # Digital Ocean
-![image](https://user-images.githubusercontent.com/48254222/142958365-a28911af-f8d4-488e-b8fa-b99508d29e88.png)
+![image](https://user-images.githubusercontent.com/48254222/142958308-f58dec5f-f53a-4071-94e8-48d5b8ed577e.png)
 ##  Especificaciones de máquina en nube.
 Basic - Premium AMD 
 1GB RAM
@@ -23,8 +23,13 @@ $6 dólares al mes
 
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
+Se encontró que el número de threads óptimo es de tal.
+
 ### Escala de grises
+Se encontró que el número de threads óptimo es de tal.
+
 ### Efecto blurring
+Se encontró que el número de threads óptimo es de tal.
 
 # Vultr
 ##  Especificaciones de máquina en nube.
