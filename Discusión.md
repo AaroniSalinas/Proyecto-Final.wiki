@@ -1,4 +1,4 @@
 Vale la pena resaltar algunas ventajas de tener una máquina virtual dedicada en algún servicio de cómputo en la nube:
-* Dado a que las VM no están corriendo procesos en segundo plano (a diferencia de nuestras computadoras), todo el procesamiento se centra en la ejecución de los códigos, por lo que obtuvimos menores tiempos de ejecución al correr los códigos en la nube.
+* Dado a que las VM no están corriendo procesos en segundo plano (a diferencia de nuestras computadoras), todo el procesamiento se centra en la ejecución de los códigos, por lo que obtuvimos menores tiempos de ejecución al correr los códigos en la nube. A pesar de que nuestras computadoras superan en características físicas a las de la VM, en la nube se obtuvieron tiempos más bajos.
 * Es posible elegir de un amplio abanico de opciones las características para esa VM (En términos de SO, memoria RAM, almacenamiento, CPUs virtuales, etc), dependiendo el objetivo del proyecto y las necesidades.
 * La prueba gratuita de algunos servicios en la nube permiten de forma fácil el despliegue de proyectos pequeños y prototipos.
