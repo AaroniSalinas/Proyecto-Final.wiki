@@ -15,13 +15,25 @@ Alrededor de $16,999MXN
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 
+Número óptimo de threads: 130
+
+Tiempo: 0.240seg
+
 ![image](https://user-images.githubusercontent.com/38736789/142959139-4dc469e3-1297-41b8-af2e-86f9990cd8ab.png)
 
 ### Escala de grises
 
+Número óptimo de threads: 1
+
+Tiempo: 2.44seg
+
 ![image](https://user-images.githubusercontent.com/38736789/142959150-9198f512-670a-40de-b5c9-897df0b4779a.png)
 
 ### Efecto blurring
+
+Número óptimo de threads: 1
+
+Tiempo: 17.276seg
 
 ![image](https://user-images.githubusercontent.com/38736789/142959164-b86cb572-7241-449c-8cdc-9cc0d5da58a6.png)
 
