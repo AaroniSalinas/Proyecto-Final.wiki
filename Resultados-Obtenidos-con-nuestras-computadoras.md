@@ -50,6 +50,7 @@ Threads/core: 16
 Threads óptimos: 160
 ```
 ##  Precio.
+Alrededor de $34,999MXN
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 ### Escala de grises
