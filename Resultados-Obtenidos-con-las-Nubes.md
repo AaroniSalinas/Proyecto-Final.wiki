@@ -47,7 +47,9 @@ $6 dólares al mes
 ### Integración
 <img width="596" alt="curv" src="https://user-images.githubusercontent.com/48254222/142959461-fdd81427-0a78-44e7-83d7-af2fd3b10a68.png">
 
-Se encontró que el número de threads óptimo es de tal.
+Número de threads óptimo: 290
+
+Tiempo: 0.540seg
 
 ### Escala de grises
 <img width="595" alt="esc" src="https://user-images.githubusercontent.com/48254222/142959460-df179e63-2b84-455e-999c-c93495a4c630.png">
