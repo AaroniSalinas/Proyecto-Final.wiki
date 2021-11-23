@@ -7,7 +7,6 @@ Procesador: Intel Core i5-8265U, 1.60GHz
 Ram: 12GB
 CPU cores: 4
 Threads/core: 8
-Threads óptimos: 130 (0.24seg)
 ```
 ##  Precio.
 Alrededor de $16,999MXN
