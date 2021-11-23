@@ -6,6 +6,7 @@ Los servicios de cómputo en la nube elegidos para la realización de este proye
 A continuación se muestran los resultados de los tiempos de ejecución vs. el número de threads, por cada uno de los códigos correspondientes, a fin de encontrar el número óptimo de threads para cada código en cada equipo de cómputo.
 # Google Cloud
 ##  Especificaciones de máquina en nube.
+##  Precio.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 ### Escala de grises
@@ -18,7 +19,7 @@ Basic - Premium AMD
 1GB RAM
 25GB SSD
 
-## Precio
+## Precio.
 $6 dólares al mes
 
 ##  Gráficas de resultados y #threads óptimo.
@@ -33,6 +34,7 @@ Se encontró que el número de threads óptimo es de tal.
 
 # Vultr
 ##  Especificaciones de máquina en nube.
+##  Precio.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 ### Escala de grises
