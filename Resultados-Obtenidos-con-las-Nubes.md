@@ -11,7 +11,7 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 OS: Linux Debian 9
 Procesador: Intel Skylake
 Ram: 4GB
-CPU cores: 2 CPUs virtuales
+CPU: 2 CPUs virtuales (1 núcleo compartido)
 ```
 ##  Precio.
 $0 prueba gratuita por 90 días.
