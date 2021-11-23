@@ -1,4 +1,4 @@
-# Jonatan Emanuel Salinas Ávila	    A01731815
+# Jonatan Emanuel Salinas Ávila       A01731815
 # Carlos Mario Bielma Avendaño        A01730645
 # Ximena Aaroni Salinas Molar         A01551723
 
