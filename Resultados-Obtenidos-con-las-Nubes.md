@@ -15,7 +15,7 @@ CPU cores: 2 CPUs virtuales
 ```
 ##  Precio.
 $0 prueba gratuita por 90 días.
-$24USD al mes.
+$28.65USD al mes.
  
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
