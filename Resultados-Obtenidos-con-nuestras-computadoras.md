@@ -98,7 +98,7 @@ Número óptimo de threads: 800
 
 Tiempo: 0.734seg
 
-<img width="597" alt="huacurv" src="https://user-images.githubusercontent.com/48254222/142966083-4f811038-9c41-4e2e-834b-05849a97e521.png">
+![image](https://user-images.githubusercontent.com/38736789/143073071-9f84116d-0c17-4029-845a-ab497fd7b93c.png)
 
 ### Escala de grises
 
@@ -106,7 +106,7 @@ Número óptimo de threads: 1
 
 Tiempo: 0.958seg
 
-<img width="597" alt="huaesc" src="https://user-images.githubusercontent.com/48254222/142966080-943631af-a359-43b6-b84d-7e292e2e794c.png">
+![image](https://user-images.githubusercontent.com/38736789/143073100-e5e0ba71-0aad-47da-92f7-d118d134196f.png)
 
 ### Efecto blurring
 
@@ -114,4 +114,4 @@ Número óptimo de threads: 1
 
 Tiempo: 8.292seg
 
-<img width="595" alt="huablur" src="https://user-images.githubusercontent.com/48254222/142966077-ab237598-9b9f-49c0-8917-27085b8ccffc.png">
+![image](https://user-images.githubusercontent.com/38736789/143073146-558d7495-236f-42aa-a30c-91e3ed7a6995.png)
