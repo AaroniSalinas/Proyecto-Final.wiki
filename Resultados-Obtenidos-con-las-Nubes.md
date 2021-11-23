@@ -6,6 +6,7 @@ Los servicios de cómputo en la nube elegidos para la realización de este proye
 A continuación se muestran los resultados de los tiempos de ejecución vs. el número de threads, por cada uno de los códigos correspondientes, a fin de encontrar el número óptimo de threads para cada código en cada equipo de cómputo. Clic [aquí](https://docs.google.com/spreadsheets/d/1Z0sxh3q16j4gDFKdUVQOcX7egEJ0V2ukOj7v3aOJkLY/edit#gid=687198738) para ver la lista completa de registros de tiempos de ejecución vs. el número de threads.
 
 # Google Cloud
+![image](https://user-images.githubusercontent.com/38736789/142965430-19b3391b-0d9d-4dd5-84fc-5650a68467ce.png)
 ##  Especificaciones de máquina virtual en la nube.
 ```
 OS: Debian GNU/Linux 10 (buster)
