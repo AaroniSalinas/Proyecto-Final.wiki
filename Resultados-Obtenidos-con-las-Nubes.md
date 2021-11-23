@@ -53,7 +53,10 @@ Tiempo: 0.540seg
 
 ### Escala de grises
 <img width="595" alt="esc" src="https://user-images.githubusercontent.com/48254222/142959460-df179e63-2b84-455e-999c-c93495a4c630.png">
-Se encontró que el número de threads óptimo es de tal.
+
+Número de threads óptimo: 1
+
+Tiempo: 0.306seg
 
 ### Efecto blurring
 <img width="597" alt="blur" src="https://user-images.githubusercontent.com/48254222/142959455-f9f26fe1-47a0-4b24-9a6e-190cd2f0d79d.png">
