@@ -1,4 +1,4 @@
-# ASUS VivoBook 512x
+# ASUS VivoBook x512
 ##  Especificaciones del equipo.
 ![vivoBook](https://user-images.githubusercontent.com/38736789/131407348-9602311b-a34b-4a88-a072-a017927210f0.jpg)
 
