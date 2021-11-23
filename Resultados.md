@@ -8,3 +8,5 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 ##  Especificaciones de máquina en nube.
 ##  Gráficas de resultados y #threads óptimo.
 **Integración**
+**Escala de grises**
+**Efecto blurring**
