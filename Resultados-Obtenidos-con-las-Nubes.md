@@ -10,8 +10,16 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 ##  Precio.
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
+
+![image](https://user-images.githubusercontent.com/38736789/142959185-ea18a61c-dd40-41aa-a20d-9199646d9061.png)
+
 ### Escala de grises
+
+![image](https://user-images.githubusercontent.com/38736789/142959192-a5b642f0-7691-41d0-98b5-cff42ebcb771.png)
+
 ### Efecto blurring
+
+![image](https://user-images.githubusercontent.com/38736789/142959201-10ecbc01-ff17-41e1-adea-693c985cbc99.png)
 
 # Digital Ocean
 ![image](https://user-images.githubusercontent.com/48254222/142958308-f58dec5f-f53a-4071-94e8-48d5b8ed577e.png)
