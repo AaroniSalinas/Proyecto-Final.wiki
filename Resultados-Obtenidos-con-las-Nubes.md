@@ -12,6 +12,7 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 OS: Debian GNU/Linux 10 (buster)
 Procesador: Intel Skylake
 RAM: 4GB
+Almacenamiento: 10GB
 CPU: 2 CPUs virtuales (1 núcleo compartido)
 ```
 ##  Precio.
