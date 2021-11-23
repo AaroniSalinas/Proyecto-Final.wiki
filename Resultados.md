@@ -13,6 +13,13 @@ A continuación se muestran los resultados de los tiempos de ejecución vs. el n
 
 # Digital Ocean
 ##  Especificaciones de máquina en nube.
+Basic - Premium AMD 
+1GB RAM
+25GB SSD
+
+## Precio
+$6 dólares al mes
+
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
 ### Escala de grises
