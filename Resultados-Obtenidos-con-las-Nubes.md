@@ -34,12 +34,16 @@ $6 dólares al mes
 
 ##  Gráficas de resultados y #threads óptimo.
 ### Integración
+<img width="596" alt="curv" src="https://user-images.githubusercontent.com/48254222/142959461-fdd81427-0a78-44e7-83d7-af2fd3b10a68.png">
+
 Se encontró que el número de threads óptimo es de tal.
 
 ### Escala de grises
+<img width="595" alt="esc" src="https://user-images.githubusercontent.com/48254222/142959460-df179e63-2b84-455e-999c-c93495a4c630.png">
 Se encontró que el número de threads óptimo es de tal.
 
 ### Efecto blurring
+<img width="597" alt="blur" src="https://user-images.githubusercontent.com/48254222/142959455-f9f26fe1-47a0-4b24-9a6e-190cd2f0d79d.png">
 Se encontró que el número de threads óptimo es de tal.
 
 # Vultr
